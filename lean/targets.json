@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222736-EA70-EveryJordanCurveInscribesASquare",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b81055189bac7ce5912c2b740a1d91b7c70b5a774c72c1cc5247a2b1d2c63139",
+      "source": {
+        "revision": "46e31d2a8c7fc46129a2ec88119ec0f85c2e2283",
+        "path": "README.md",
+        "sha256": "55082c1784726de4649ae8e8edfbdadc001cd47cfc090cb002cce5e3e0be7126",
+        "authors": [
+          "Terence Tao"
+        ],
+        "locator": "Terence Tao, An integration approach to the Toeplitz square peg problem, arXiv:1611.07441v2 (7 June 2017). Section 1 (Introduction), Conjecture 1.1 (Square Peg Problem). The definition of inscribing a square is in the opening paragraph.",
+        "prior_credit": "The question is traditionally attributed to Otto Toeplitz. In the historical discussion of reference [26], Tao reports Toeplitz's 1911 claim for convex curves without a published proof. Tao's Conjecture 1.1 supplies the general formulation. Greene and Lobb's theorem supplies the square conclusion under the smooth Jordan curve hypothesis."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the image of every continuous embedding \\(\\gamma\\colon S^1\\hookrightarrow\\mathbb{R}^2\\) contain all four vertices of a Euclidean square of positive side length? Inscription requires only the four vertices to lie on the curve.",
+          "title": "Inscribed Square Problem (Toeplitz Square Peg Problem)",
+          "value": "The formalization gives a single proposition for arbitrary Jordan embeddings and fixes the Euclidean metric, positive side length and vertex membership conditions. A proof or counterexample would settle the general square question."
+        },
+        "zh": {
+          "statement": "任取连续嵌入 \\(\\gamma\\colon S^1\\hookrightarrow\\mathbb{R}^2\\)，其像是否包含某个边长为正的欧氏正方形的全部四个顶点？内接只要求四个顶点落在曲线上。",
+          "title": "内接正方形问题（托普利茨方钉问题）",
+          "value": "这一形式化把任意若尔当嵌入纳入同一个命题，并明确欧氏距离、正边长和四个顶点在曲线上的条件。证明或反例都能回答一般的内接正方形问题。"
+        }
+      }
+    }
+  }
 }
